@@ -44,6 +44,7 @@ export const metadata: Metadata = {
     "International Startup Foundation",
     "GIET University Gunupur",
     "IncubateX",
+    "ACIC GIETU",
     "Tribal Entrepreneurship",
     "Rural Innovation",
     "Junicorn",

@@ -20,7 +20,7 @@ export function InstitutionalLogos({
           Convened Under The Aegis Of
         </p>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5 sm:gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4">
           {PARTNERS_ORGANIZATIONS.map((org) => (
             <a
               key={org.id}

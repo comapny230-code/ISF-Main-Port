@@ -58,7 +58,7 @@ export function RegistrationCTA() {
             GIET University, Gunupur, Odisha
           </span>
           <span className="hidden sm:block text-white/20">|</span>
-          <span className="text-[#a8c4b8]">ISF · GIET · IncubateX</span>
+          <span className="text-[#a8c4b8]">ISF · GIET · IncubateX · ACIC</span>
         </div>
       </Container>
     </section>

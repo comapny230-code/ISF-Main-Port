@@ -42,6 +42,15 @@ const ORGANIZERS: OrganizerItem[] = [
     logo: "/logos/incubatex-logo.webp",
     href: "https://www.incubationx.com",
   },
+  {
+    name: "ACIC GIETU",
+    fullName: "Atal Community Innovation Centre",
+    role: "Incubation Partner",
+    badgeStyle: "bg-[#eff6ff] text-[#1d4ed8] border-[#bfdbfe]",
+    description: "Community innovation centre established under AIM, NITI Aayog to nurture grassroots ventures and rural innovators.",
+    logo: "/logos/acic-logo.webp",
+    href: "https://www.acicgietu.in",
+  },
 ];
 
 export function OrganizersPartnersSection() {
@@ -80,8 +89,8 @@ export function OrganizersPartnersSection() {
           </p>
         </div>
 
-        {/* 3-Column Card Grid: Compact horizontal list on mobile, premium pedestal cards on tablet/desktop */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-2.5 sm:gap-5 lg:gap-6 max-w-5xl mx-auto">
+        {/* 4-Column Card Grid: Compact horizontal list on mobile, pedestal cards on tablet/desktop */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-4 md:gap-5 max-w-6xl mx-auto">
           {ORGANIZERS.map((org) => (
             <a
               key={org.name}
@@ -89,7 +98,7 @@ export function OrganizersPartnersSection() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`${org.fullName}, ${org.role}`}
-              className="group relative flex flex-row md:flex-col items-center text-left md:text-center p-3 sm:p-4 md:p-7 rounded-2xl md:rounded-3xl bg-white border border-[#e8e2d5] shadow-[0_2px_12px_rgba(28,25,23,0.03)] hover:shadow-[0_16px_36px_rgba(194,94,56,0.10)] hover:border-[#c25e38]/35 hover:-translate-y-0.5 md:hover:-translate-y-1 transition-all duration-300 gap-3 md:gap-0"
+              className="group relative flex flex-row md:flex-col items-center text-left md:text-center p-3 sm:p-4 md:p-5 lg:p-6 rounded-2xl md:rounded-3xl bg-white border border-[#e8e2d5] shadow-[0_2px_12px_rgba(28,25,23,0.03)] hover:shadow-[0_16px_36px_rgba(194,94,56,0.10)] hover:border-[#c25e38]/35 hover:-translate-y-0.5 md:hover:-translate-y-1 transition-all duration-300 gap-3 md:gap-0"
             >
               {/* Subtle accent hover indicator line */}
               <div className="hidden md:block absolute top-0 inset-x-8 h-[2px] bg-gradient-to-r from-transparent via-[#c25e38]/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-full" />

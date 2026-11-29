@@ -77,6 +77,7 @@ export type OrganizationRole =
   | "Organizer" 
   | "Host Institution" 
   | "Associated Innovation Foundation" 
+  | "Incubation Partner"
   | "Ecosystem Partner";
 
 export interface PartnerOrganization {

@@ -587,6 +587,23 @@ export const PARTNERS_ORGANIZATIONS: PartnerOrganization[] = [
     location: "India",
     isPrimary: true,
   },
+  {
+    id: "org-acic",
+    name: "ACIC GIET University Gunupur",
+    abbreviation: "ACIC GIETU",
+    role: "Incubation Partner",
+    website: "https://www.acicgietu.in/",
+    logoUrl: "/logos/acic-logo.webp",
+    logoAlt: "ACIC GIET University Gunupur Official Logo",
+    description: "Atal Community Innovation Centre (ACIC) at GIET University Gunupur, established under Atal Innovation Mission (AIM), NITI Aayog, Government of India, to nurture grassroots innovation, tribal entrepreneurship, and rural livelihood solutions.",
+    highlights: [
+      "Supported by Atal Innovation Mission (AIM), NITI Aayog, Govt of India",
+      "Prototyping, maker space & incubation for rural & tribal innovators",
+      "Grassroots venture mentoring and intellectual property support"
+    ],
+    location: "Gunupur, Rayagada, Odisha, India",
+    isPrimary: true,
+  },
 ];
 
 import { OFFICIAL_TRACKS } from "@/lib/config/tracks";

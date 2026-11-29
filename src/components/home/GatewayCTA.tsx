@@ -51,7 +51,7 @@ export function GatewayCTA() {
           <span>•</span>
           <span>GIET University, Gunupur, Odisha</span>
           <span>•</span>
-          <span>ISF • GIET • IncubateX</span>
+          <span>ISF • GIET • IncubateX • ACIC</span>
         </div>
       </Container>
     </section>
