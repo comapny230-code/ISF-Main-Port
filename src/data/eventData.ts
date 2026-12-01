@@ -604,6 +604,23 @@ export const PARTNERS_ORGANIZATIONS: PartnerOrganization[] = [
     location: "Gunupur, Rayagada, Odisha, India",
     isPrimary: true,
   },
+  {
+    id: "org-eyuva",
+    name: "E-YUVA Center GIET University",
+    abbreviation: "E-YUVA",
+    role: "Ecosystem Partner",
+    website: "https://www.linkedin.com/in/e-yuva-center-giet-university-067500242",
+    logoUrl: "/logos/eyuva-logo.webp",
+    logoAlt: "E-YUVA Center GIET University Official Logo",
+    description: "BIRAC-supported Empowering Youth for Undertaking Value Added Innovative Translational Research (E-YUVA) Center at GIET University, fostering young biotech and translational research entrepreneurs.",
+    highlights: [
+      "Supported by BIRAC, Department of Biotechnology, Govt of India",
+      "Pre-incubation and translational research fellowships for youth",
+      "Mentoring student and early-stage biotech innovators"
+    ],
+    location: "Gunupur, Rayagada, Odisha, India",
+    isPrimary: true,
+  },
 ];
 
 import { OFFICIAL_TRACKS } from "@/lib/config/tracks";
