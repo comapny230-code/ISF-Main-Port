@@ -317,7 +317,7 @@ export default function AboutPage() {
                   },
                   "2005–2026": {
                     tag: "Quality Benchmark",
-                    shortTitle: "NAAC 'A' & NBA Accreditations",
+                    shortTitle: "NAAC & NBA Accreditations",
                     easyDesc: "Continuously accredited by NAAC and NBA across engineering disciplines for premier outcome-based technical education."
                   },
                   "2018": {
