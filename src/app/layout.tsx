@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Libre_Baskerville, Great_Vibes } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 import { DIWALI_ENDS_AT } from "@/components/diwali/DiwaliDecor";
 import { PublicHeaderWrapper, PublicFooterWrapper } from "@/components/layout/ConditionalPublicLayout";
 import { SmoothScroll } from "@/components/common/SmoothScroll";
@@ -120,6 +121,9 @@ export default function RootLayout({
 
         {/* Public Global Footer (Suppressed on /admin) */}
         <PublicFooterWrapper />
+
+        {/* Vercel Web Analytics */}
+        <Analytics />
       </body>
     </html>
   );
