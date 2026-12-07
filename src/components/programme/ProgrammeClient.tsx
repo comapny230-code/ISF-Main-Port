@@ -141,14 +141,14 @@ function CeremonyAccordion({
           {open ? <ChevronUp className="w-3 h-3" /> : <ChevronDown className="w-3 h-3" />}
         </span>
         {open
-          ? "Collapse Ceremony Protocol"
-          : "View Minute-by-Minute Ceremony Protocol (09:30 – 11:25 AM)"}
+          ? "Collapse Inaugural Ceremony Protocol"
+          : "View Minute-by-Minute Inaugural Ceremony Schedule (02:00 PM – 05:00 PM)"}
       </button>
 
       <div
         className={cn(
           "overflow-hidden transition-all duration-300 ease-in-out",
-          open ? "max-h-[500px] opacity-100 mt-3" : "max-h-0 opacity-0"
+          open ? "max-h-[1400px] opacity-100 mt-3" : "max-h-0 opacity-0"
         )}
       >
         <div className="bg-[#faf8f5] rounded-xl border border-[#ede7db] divide-y divide-[#ede7db]/60 overflow-hidden">
@@ -249,7 +249,7 @@ function SessionRow({
               <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                 <h4 className="text-xs font-bold uppercase tracking-wider text-[#c25022] flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#e87042]" />
-                  3rd Cohort Demo Day Domain Venues (02:30 PM – 05:30 PM)
+                  3rd Cohort Demo Day Domain Venues (04:00 PM – 07:30 PM)
                 </h4>
                 <span className="text-[11px] font-semibold text-[#78716c] bg-[#ede7db]/60 px-2 py-0.5 rounded-md">
                   CSE Building
@@ -373,7 +373,7 @@ export function ProgrammeClient() {
             <div
               role="tablist"
               aria-label="Select summit day"
-              className="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-8 p-1.5 rounded-2xl bg-[#f0ece4] border border-[#e6dfd1]"
+              className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2 mb-8 p-1.5 rounded-2xl bg-[#f0ece4] border border-[#e6dfd1]"
             >
               {PROGRAMME_DAYS.map((day) => {
                 const isSelected = day.id === selectedDayId;
