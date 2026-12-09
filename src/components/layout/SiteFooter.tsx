@@ -81,20 +81,20 @@ export function SiteFooter() {
                 </div>
                 <div className="mt-2 space-y-1.5 text-[11px] font-bold leading-relaxed text-[#d6d0c7]">
                   <a
-                    href="https://focus-trigger-automation-website.vercel.app"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block transition-colors hover:text-[#e87042] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e87042] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0b0c10]"
-                  >
-                    Amartya Sarangee <span className="font-medium text-[#a8a29e]">· FocusTrigger Automation</span>
-                  </a>
-                  <a
                     href="https://mdfaizaanrazakhan.netlify.app"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block transition-colors hover:text-[#e87042] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e87042] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0b0c10]"
                   >
-                    <span className="text-[#78716c]">&amp;</span>{" "}MD Faizaan Raza Khan
+                    MD Faizaan Raza Khan
+                  </a>
+                  <a
+                    href="https://focus-trigger-automation-website.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block transition-colors hover:text-[#e87042] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#e87042] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0b0c10]"
+                  >
+                    <span className="text-[#78716c]">&amp;</span>{" "}Amartya Sarangee <span className="font-medium text-[#a8a29e]">· FocusTrigger Automation</span>
                   </a>
                 </div>
               </div>
